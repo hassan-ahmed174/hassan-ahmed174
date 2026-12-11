@@ -1,6 +1,16 @@
-# Hi, I'm Syed Hassan Ahmed 👋
+<div align="center">
 
-### Computer Science Student | Future Software Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C6FF&height=200&section=header&text=Syed%20Hassan%20Ahmed&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BSCS%20Student%20%7C%20Future%20Software%20Engineer&descSize=18&descAlignY=60" alt="Syed Hassan Ahmed" />
+
+<a href="https://github.com/hassan-ahmed174">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hassan+%F0%9F%91%8B;Computer+Science+Student+%40+DUET;Frontend+%26+Software+Development;Cloud+Computing+%26+AI+Enthusiast;Building+Solutions.+Solving+Problems." alt="Typing animation" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
 
 🎓 BSCS student at **Dawood University of Engineering & Technology (DUET)**, Karachi, Class of '28
 💻 Exploring code, building projects and learning new technologies
